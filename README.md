@@ -1,6 +1,6 @@
 ![Banner](./royal-banner.svg)
 
-# Hi, I’m **Your Name** 👑  
+# This is **Priyanshu Kumar Singh** 👑  
 _Designing clean systems & timeless code._
 
 ---
